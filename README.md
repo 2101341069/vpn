@@ -8,3 +8,10 @@
 
 ## 连接
 https://llgjc1.com/#/register?code=VjMONhm2
+
+## 使用情况
+youtou的4k视频流畅播放
+<img width="2792" height="1500" alt="image" src="https://github.com/user-attachments/assets/1a3fbe7b-ad29-4e6b-b08f-b2add90e3b36" />
+
+节点延迟比较低
+<img width="2880" height="1704" alt="image" src="https://github.com/user-attachments/assets/12acca7b-d1a0-4d20-a5f8-2b6db06e6d8d" />
